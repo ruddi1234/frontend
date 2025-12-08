@@ -1,13 +1,14 @@
 import type { Metadata } from 'next'
 import { Inter } from 'next/font/google'
 import './globals.css'
+import { SITE } from '@/constants'
 
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'Malik & Co. — Reliable Power Solutions | Inverter Batteries, Car Batteries & Solar Products',
-  description: 'Trusted dealer in Rohtak for inverter batteries, car batteries, and solar energy solutions. Quality products and prompt service for homes and businesses.',
-  keywords: 'inverter batteries, car batteries, solar products, Rohtak, power solutions, Malik & Co',
+  title: `${SITE.name} — ${SITE.tagline}`,
+  description: 'Premium battery packs and EV charging solutions for fleets, OEMs, and distributors. B2B electric vehicle and battery technology partner.',
+  keywords: 'EV batteries, electric vehicle charging, battery packs, fleet charging, B2B batteries, EV solutions, Malik & Company',
 }
 
 export default function RootLayout({
